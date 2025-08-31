@@ -1,0 +1,6 @@
+@AuthSystem.Presentation_HostAddress = http://localhost:5002
+
+GET {{AuthSystem.Presentation_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

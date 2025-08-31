@@ -1,0 +1,11 @@
+D:\YHUser\TESTPRJ\AuthSystem\src\Application\AuthSystem.Application\bin\Debug\net8.0\AuthSystem.Application.deps.json
+D:\YHUser\TESTPRJ\AuthSystem\src\Application\AuthSystem.Application\bin\Debug\net8.0\AuthSystem.Application.dll
+D:\YHUser\TESTPRJ\AuthSystem\src\Application\AuthSystem.Application\bin\Debug\net8.0\AuthSystem.Application.pdb
+D:\YHUser\TESTPRJ\AuthSystem\src\Application\AuthSystem.Application\obj\Debug\net8.0\AuthSystem.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\YHUser\TESTPRJ\AuthSystem\src\Application\AuthSystem.Application\obj\Debug\net8.0\AuthSystem.Application.AssemblyInfoInputs.cache
+D:\YHUser\TESTPRJ\AuthSystem\src\Application\AuthSystem.Application\obj\Debug\net8.0\AuthSystem.Application.AssemblyInfo.cs
+D:\YHUser\TESTPRJ\AuthSystem\src\Application\AuthSystem.Application\obj\Debug\net8.0\AuthSystem.Application.csproj.CoreCompileInputs.cache
+D:\YHUser\TESTPRJ\AuthSystem\src\Application\AuthSystem.Application\obj\Debug\net8.0\AuthSystem.Application.dll
+D:\YHUser\TESTPRJ\AuthSystem\src\Application\AuthSystem.Application\obj\Debug\net8.0\refint\AuthSystem.Application.dll
+D:\YHUser\TESTPRJ\AuthSystem\src\Application\AuthSystem.Application\obj\Debug\net8.0\AuthSystem.Application.pdb
+D:\YHUser\TESTPRJ\AuthSystem\src\Application\AuthSystem.Application\obj\Debug\net8.0\ref\AuthSystem.Application.dll

@@ -1,0 +1,1 @@
+this project is "JWT + Session-based"

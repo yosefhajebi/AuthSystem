@@ -1,0 +1,11 @@
+D:\YHUser\TESTPRJ\AuthSystem\src\SharedKernel\AuthSystem.SharedKernel\bin\Debug\net8.0\AuthSystem.SharedKernel.deps.json
+D:\YHUser\TESTPRJ\AuthSystem\src\SharedKernel\AuthSystem.SharedKernel\bin\Debug\net8.0\AuthSystem.SharedKernel.dll
+D:\YHUser\TESTPRJ\AuthSystem\src\SharedKernel\AuthSystem.SharedKernel\bin\Debug\net8.0\AuthSystem.SharedKernel.pdb
+D:\YHUser\TESTPRJ\AuthSystem\src\SharedKernel\AuthSystem.SharedKernel\obj\Debug\net8.0\AuthSystem.SharedKernel.GeneratedMSBuildEditorConfig.editorconfig
+D:\YHUser\TESTPRJ\AuthSystem\src\SharedKernel\AuthSystem.SharedKernel\obj\Debug\net8.0\AuthSystem.SharedKernel.AssemblyInfoInputs.cache
+D:\YHUser\TESTPRJ\AuthSystem\src\SharedKernel\AuthSystem.SharedKernel\obj\Debug\net8.0\AuthSystem.SharedKernel.AssemblyInfo.cs
+D:\YHUser\TESTPRJ\AuthSystem\src\SharedKernel\AuthSystem.SharedKernel\obj\Debug\net8.0\AuthSystem.SharedKernel.csproj.CoreCompileInputs.cache
+D:\YHUser\TESTPRJ\AuthSystem\src\SharedKernel\AuthSystem.SharedKernel\obj\Debug\net8.0\AuthSystem.SharedKernel.dll
+D:\YHUser\TESTPRJ\AuthSystem\src\SharedKernel\AuthSystem.SharedKernel\obj\Debug\net8.0\refint\AuthSystem.SharedKernel.dll
+D:\YHUser\TESTPRJ\AuthSystem\src\SharedKernel\AuthSystem.SharedKernel\obj\Debug\net8.0\AuthSystem.SharedKernel.pdb
+D:\YHUser\TESTPRJ\AuthSystem\src\SharedKernel\AuthSystem.SharedKernel\obj\Debug\net8.0\ref\AuthSystem.SharedKernel.dll

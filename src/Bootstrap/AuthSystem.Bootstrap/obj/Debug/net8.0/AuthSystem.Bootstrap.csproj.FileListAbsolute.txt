@@ -1,0 +1,14 @@
+D:\YHUser\TESTPRJ\AuthSystem\src\Bootstrap\AuthSystem.Bootstrap\bin\Debug\net8.0\AuthSystem.Bootstrap.exe
+D:\YHUser\TESTPRJ\AuthSystem\src\Bootstrap\AuthSystem.Bootstrap\bin\Debug\net8.0\AuthSystem.Bootstrap.deps.json
+D:\YHUser\TESTPRJ\AuthSystem\src\Bootstrap\AuthSystem.Bootstrap\bin\Debug\net8.0\AuthSystem.Bootstrap.runtimeconfig.json
+D:\YHUser\TESTPRJ\AuthSystem\src\Bootstrap\AuthSystem.Bootstrap\bin\Debug\net8.0\AuthSystem.Bootstrap.dll
+D:\YHUser\TESTPRJ\AuthSystem\src\Bootstrap\AuthSystem.Bootstrap\bin\Debug\net8.0\AuthSystem.Bootstrap.pdb
+D:\YHUser\TESTPRJ\AuthSystem\src\Bootstrap\AuthSystem.Bootstrap\obj\Debug\net8.0\AuthSystem.Bootstrap.GeneratedMSBuildEditorConfig.editorconfig
+D:\YHUser\TESTPRJ\AuthSystem\src\Bootstrap\AuthSystem.Bootstrap\obj\Debug\net8.0\AuthSystem.Bootstrap.AssemblyInfoInputs.cache
+D:\YHUser\TESTPRJ\AuthSystem\src\Bootstrap\AuthSystem.Bootstrap\obj\Debug\net8.0\AuthSystem.Bootstrap.AssemblyInfo.cs
+D:\YHUser\TESTPRJ\AuthSystem\src\Bootstrap\AuthSystem.Bootstrap\obj\Debug\net8.0\AuthSystem.Bootstrap.csproj.CoreCompileInputs.cache
+D:\YHUser\TESTPRJ\AuthSystem\src\Bootstrap\AuthSystem.Bootstrap\obj\Debug\net8.0\AuthSystem.Bootstrap.dll
+D:\YHUser\TESTPRJ\AuthSystem\src\Bootstrap\AuthSystem.Bootstrap\obj\Debug\net8.0\refint\AuthSystem.Bootstrap.dll
+D:\YHUser\TESTPRJ\AuthSystem\src\Bootstrap\AuthSystem.Bootstrap\obj\Debug\net8.0\AuthSystem.Bootstrap.pdb
+D:\YHUser\TESTPRJ\AuthSystem\src\Bootstrap\AuthSystem.Bootstrap\obj\Debug\net8.0\AuthSystem.Bootstrap.genruntimeconfig.cache
+D:\YHUser\TESTPRJ\AuthSystem\src\Bootstrap\AuthSystem.Bootstrap\obj\Debug\net8.0\ref\AuthSystem.Bootstrap.dll

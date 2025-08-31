@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "IZB6i1Dzxod1mfOTv9wKFbKHP3gTmFJzVgyz5642Rc7uQFDOCpFCy7JWMsGzSB0VuTYaDLgqHLJ8f57JJ/ROHA==",
+  "success": true,
+  "projectFilePath": "D:\\YHUser\\TESTPRJ\\AuthSystem\\src\\Presentation\\AuthSystem.Presentation\\AuthSystem.Presentation.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Y.Hajebi.Nomatec\\.nuget\\packages\\microsoft.aspnetcore.openapi\\8.0.1\\microsoft.aspnetcore.openapi.8.0.1.nupkg.sha512",
+    "C:\\Users\\Y.Hajebi.Nomatec\\.nuget\\packages\\microsoft.extensions.apidescription.server\\6.0.5\\microsoft.extensions.apidescription.server.6.0.5.nupkg.sha512",
+    "C:\\Users\\Y.Hajebi.Nomatec\\.nuget\\packages\\microsoft.openapi\\1.4.3\\microsoft.openapi.1.4.3.nupkg.sha512",
+    "C:\\Users\\Y.Hajebi.Nomatec\\.nuget\\packages\\swashbuckle.aspnetcore\\6.4.0\\swashbuckle.aspnetcore.6.4.0.nupkg.sha512",
+    "C:\\Users\\Y.Hajebi.Nomatec\\.nuget\\packages\\swashbuckle.aspnetcore.swagger\\6.4.0\\swashbuckle.aspnetcore.swagger.6.4.0.nupkg.sha512",
+    "C:\\Users\\Y.Hajebi.Nomatec\\.nuget\\packages\\swashbuckle.aspnetcore.swaggergen\\6.4.0\\swashbuckle.aspnetcore.swaggergen.6.4.0.nupkg.sha512",
+    "C:\\Users\\Y.Hajebi.Nomatec\\.nuget\\packages\\swashbuckle.aspnetcore.swaggerui\\6.4.0\\swashbuckle.aspnetcore.swaggerui.6.4.0.nupkg.sha512"
+  ],
+  "logs": []
+}

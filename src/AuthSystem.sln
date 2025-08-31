@@ -1,0 +1,72 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "domain", "domain", "{A22A5DCF-1194-4B8E-92BE-78E8B6560F5C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuthSystem.Domain", "domain\AuthSystem.Domain\AuthSystem.Domain.csproj", "{474CF184-7411-4D20-BEA6-867C54B5E7D9}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Application", "Application", "{03BF5538-E723-4FE4-AA53-D646675F05CB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuthSystem.Application", "Application\AuthSystem.Application\AuthSystem.Application.csproj", "{88101DD0-1C8F-44F2-86E5-C7D93B9E5B46}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{0BDD55C0-52C2-427C-8D55-4EB52CE738BD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuthSystem.Infrastructure", "Infrastructure\AuthSystem.Infrastructure\AuthSystem.Infrastructure.csproj", "{A1F33BCF-11D7-45AD-ABBD-04644D231E7D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presentation", "Presentation", "{02C2895D-F9D1-4892-907E-2924F026492B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuthSystem.Presentation", "Presentation\AuthSystem.Presentation\AuthSystem.Presentation.csproj", "{21679E28-50EC-4B5C-93B5-600EF0814D38}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Bootstrap", "Bootstrap", "{E4EB312E-9993-4757-B25F-748D3FF9E3D2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuthSystem.Bootstrap", "Bootstrap\AuthSystem.Bootstrap\AuthSystem.Bootstrap.csproj", "{7A578AF6-53DF-4D7A-8A0A-9EC7403FE1C0}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "SharedKernel", "SharedKernel", "{2F87FBEA-9CE6-4FC9-AC03-2FC6A0BDE6CF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuthSystem.SharedKernel", "SharedKernel\AuthSystem.SharedKernel\AuthSystem.SharedKernel.csproj", "{AB995D64-E06D-4EB8-9096-E055E77546CC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{474CF184-7411-4D20-BEA6-867C54B5E7D9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{474CF184-7411-4D20-BEA6-867C54B5E7D9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{474CF184-7411-4D20-BEA6-867C54B5E7D9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{474CF184-7411-4D20-BEA6-867C54B5E7D9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{88101DD0-1C8F-44F2-86E5-C7D93B9E5B46}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{88101DD0-1C8F-44F2-86E5-C7D93B9E5B46}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{88101DD0-1C8F-44F2-86E5-C7D93B9E5B46}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{88101DD0-1C8F-44F2-86E5-C7D93B9E5B46}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1F33BCF-11D7-45AD-ABBD-04644D231E7D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1F33BCF-11D7-45AD-ABBD-04644D231E7D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1F33BCF-11D7-45AD-ABBD-04644D231E7D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1F33BCF-11D7-45AD-ABBD-04644D231E7D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{21679E28-50EC-4B5C-93B5-600EF0814D38}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{21679E28-50EC-4B5C-93B5-600EF0814D38}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{21679E28-50EC-4B5C-93B5-600EF0814D38}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{21679E28-50EC-4B5C-93B5-600EF0814D38}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7A578AF6-53DF-4D7A-8A0A-9EC7403FE1C0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7A578AF6-53DF-4D7A-8A0A-9EC7403FE1C0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7A578AF6-53DF-4D7A-8A0A-9EC7403FE1C0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7A578AF6-53DF-4D7A-8A0A-9EC7403FE1C0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AB995D64-E06D-4EB8-9096-E055E77546CC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AB995D64-E06D-4EB8-9096-E055E77546CC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AB995D64-E06D-4EB8-9096-E055E77546CC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AB995D64-E06D-4EB8-9096-E055E77546CC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{474CF184-7411-4D20-BEA6-867C54B5E7D9} = {A22A5DCF-1194-4B8E-92BE-78E8B6560F5C}
+		{88101DD0-1C8F-44F2-86E5-C7D93B9E5B46} = {03BF5538-E723-4FE4-AA53-D646675F05CB}
+		{A1F33BCF-11D7-45AD-ABBD-04644D231E7D} = {0BDD55C0-52C2-427C-8D55-4EB52CE738BD}
+		{21679E28-50EC-4B5C-93B5-600EF0814D38} = {02C2895D-F9D1-4892-907E-2924F026492B}
+		{7A578AF6-53DF-4D7A-8A0A-9EC7403FE1C0} = {E4EB312E-9993-4757-B25F-748D3FF9E3D2}
+		{AB995D64-E06D-4EB8-9096-E055E77546CC} = {2F87FBEA-9CE6-4FC9-AC03-2FC6A0BDE6CF}
+	EndGlobalSection
+EndGlobal
